@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>TikTok bağlantısı</title><style>body{font-family:Montserrat,Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}h1{color:#b8860b}h2{margin-top:28px}footer{margin-top:40px;font-size:.9em;color:#666}code{background:#f3f3f3;padding:8px 12px;display:block;word-break:break-all;font-size:1.1em}</style></head><body>
+<h1>TikTok bağlantısı</h1><div id="o">Yükleniyor…</div>
+<script>
+var p=new URLSearchParams(location.search),c=p.get('code'),e=p.get('error'),o=document.getElementById('o');
+function t(s){return document.createTextNode(s)}
+o.textContent='';
+if(c){var h=document.createElement('p');h.appendChild(t('Onay alındı. Aşağıdaki kodun tamamını kopyalayıp Claude\'a gönder:'));o.appendChild(h);var k=document.createElement('code');k.textContent=c;o.appendChild(k);}
+else if(e){o.appendChild(t('Hata: '+e+' — '+(p.get('error_description')||'')));}
+else{o.appendChild(t('Bu sayfa TikTok onayından sonra açılır. Kod bulunamadı.'));}
+</script>
+<p style="font-size:.9em;color:#666">Bu sayfa kodu hiçbir yere göndermez, yalnızca ekranda gösterir.</p>
+</body></html>
